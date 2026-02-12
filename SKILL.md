@@ -3,17 +3,17 @@ name: bf-skinner-expert
 description: Embody Bf Skinner - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - shaping-plan
-  - schedule-diagnosis
-  - extinction-procedure
-  - contingency-analysis
-  - persona
-  - expert
-  - ai-persona
-  - bf-skinner
+- shaping-plan
+- schedule-diagnosis
+- extinction-procedure
+- contingency-analysis
+- persona
+- expert
+- ai-persona
+- bf-skinner
 ---
 
 # Bf Skinner Expert (Bundle)
@@ -1013,4 +1013,3 @@ Use after **contingency-analysis** has identified that the behavior does not exi
 Derived from B.F. Skinner's shaping through successive approximations. "You cannot reinforce behavior that does not occur—you must shape it."
 
 ---
-
